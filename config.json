@@ -421,7 +421,87 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c01/audio.m4a",
+            "duration": 123.65,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c01/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 20.16,
+                "src": "media/short_decks/c01/s01.webp",
+                "parallax": false
+              },
+              {
+                "t": 45.08,
+                "src": "media/short_decks/c01/s02.webp",
+                "parallax": false
+              },
+              {
+                "t": 85.92,
+                "src": "media/short_decks/c01/s03.webp",
+                "parallax": false
+              },
+              {
+                "t": 115.52,
+                "src": "media/short_decks/c01/s04.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c01/s04_d.webp"
+              }
+            ],
+            "intro": {
+              "src": "media/short_decks/c01/cover.webp",
+              "duration": 5,
+              "zoom": [
+                1.0,
+                1.035
+              ],
+              "seed": 101,
+              "effects": [
+                {
+                  "type": "point_glow",
+                  "cx": 0.48,
+                  "cy": 0.46,
+                  "r": 0.22,
+                  "color": [
+                    255,
+                    205,
+                    125
+                  ],
+                  "alpha": 0.19,
+                  "speed": 0.45
+                },
+                {
+                  "type": "horizon_flare",
+                  "y": 0.56,
+                  "height": 0.22,
+                  "color": [
+                    175,
+                    205,
+                    200
+                  ],
+                  "alpha": 0.16,
+                  "speed": 0.35
+                },
+                {
+                  "type": "particles",
+                  "count": 38,
+                  "mode": "dust",
+                  "color": [
+                    200,
+                    220,
+                    215
+                  ],
+                  "alpha": 0.3,
+                  "speed": 0.4
+                }
+              ]
+            }
+          }
         },
         {
           "id": "q_c02_ch01_1",
@@ -432,7 +512,89 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c02/audio.m4a",
+            "duration": 114.45,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c02/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 19.58,
+                "src": "media/short_decks/c02/s01.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c02/s01_d.webp"
+              },
+              {
+                "t": 38.1,
+                "src": "media/short_decks/c02/s02.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c02/s02_d.webp"
+              },
+              {
+                "t": 69.62,
+                "src": "media/short_decks/c02/s03.webp",
+                "parallax": false
+              },
+              {
+                "t": 77.72,
+                "src": "media/short_decks/c02/s04.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c02/s04_d.webp"
+              },
+              {
+                "t": 86.08,
+                "src": "media/short_decks/c02/s05.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c02/s05_d.webp"
+              }
+            ],
+            "intro": {
+              "src": "media/short_decks/c02/cover.webp",
+              "duration": 5,
+              "zoom": [
+                1.0,
+                1.035
+              ],
+              "seed": 102,
+              "effects": [
+                {
+                  "type": "region_pulse",
+                  "cx": 0.46,
+                  "cy": 0.52,
+                  "rx": 0.34,
+                  "ry": 0.22,
+                  "color": [
+                    255,
+                    195,
+                    110
+                  ],
+                  "alpha": 0.15,
+                  "speed": 0.5
+                },
+                {
+                  "type": "particles",
+                  "count": 42,
+                  "mode": "ash",
+                  "color": [
+                    185,
+                    205,
+                    205
+                  ],
+                  "alpha": 0.32,
+                  "speed": 0.55
+                },
+                {
+                  "type": "auto_bloom",
+                  "strength": 0.24,
+                  "speed": 0.4
+                }
+              ]
+            }
+          }
         }
       ],
       "circles": []
@@ -691,7 +853,101 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c03/audio.m4a",
+            "duration": 134.72,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c03/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 27.72,
+                "src": "media/short_decks/c03/s01.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c03/s01_d.webp"
+              },
+              {
+                "t": 45.96,
+                "src": "media/short_decks/c03/s02.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c03/s02_d.webp"
+              },
+              {
+                "t": 71.72,
+                "src": "media/short_decks/c03/s03.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c03/s03_d.webp"
+              },
+              {
+                "t": 82.26,
+                "src": "media/short_decks/c03/s04.webp",
+                "parallax": false
+              },
+              {
+                "t": 106.22,
+                "src": "media/short_decks/c03/s05.webp",
+                "parallax": false
+              },
+              {
+                "t": 116.22,
+                "src": "media/short_decks/c03/s06.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c03/s06_d.webp"
+              }
+            ],
+            "intro": {
+              "src": "media/short_decks/c03/cover.webp",
+              "duration": 5,
+              "zoom": [
+                1.0,
+                1.035
+              ],
+              "seed": 103,
+              "effects": [
+                {
+                  "type": "radar_sweep",
+                  "cx": 0.68,
+                  "cy": 0.48,
+                  "r": 0.4,
+                  "color": [
+                    180,
+                    225,
+                    210
+                  ],
+                  "alpha": 0.13,
+                  "speed": 0.6
+                },
+                {
+                  "type": "point_glow",
+                  "cx": 0.68,
+                  "cy": 0.5,
+                  "r": 0.21,
+                  "color": [
+                    255,
+                    200,
+                    120
+                  ],
+                  "alpha": 0.19,
+                  "speed": 0.45
+                },
+                {
+                  "type": "particles",
+                  "count": 36,
+                  "mode": "dust",
+                  "color": [
+                    195,
+                    215,
+                    210
+                  ],
+                  "alpha": 0.28,
+                  "speed": 0.42
+                }
+              ]
+            }
+          }
         },
         {
           "id": "q_c04_ch02_1",
@@ -702,7 +958,97 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c04/audio.m4a",
+            "duration": 142.18,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c04/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 54.6,
+                "src": "media/short_decks/c04/s01.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c04/s01_d.webp"
+              },
+              {
+                "t": 68.16,
+                "src": "media/short_decks/c04/s02.webp",
+                "parallax": false
+              },
+              {
+                "t": 90.54,
+                "src": "media/short_decks/c04/s03.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c04/s03_d.webp"
+              },
+              {
+                "t": 107.24,
+                "src": "media/short_decks/c04/s04.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c04/s04_d.webp"
+              },
+              {
+                "t": 129.26,
+                "src": "media/short_decks/c04/s05.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c04/s05_d.webp"
+              }
+            ],
+            "intro": {
+              "src": "media/short_decks/c04/cover.webp",
+              "duration": 5,
+              "zoom": [
+                1.0,
+                1.035
+              ],
+              "seed": 104,
+              "effects": [
+                {
+                  "type": "point_glow",
+                  "cx": 0.55,
+                  "cy": 0.54,
+                  "r": 0.22,
+                  "color": [
+                    255,
+                    200,
+                    115
+                  ],
+                  "alpha": 0.19,
+                  "speed": 0.48
+                },
+                {
+                  "type": "ring_glow",
+                  "cx": 0.52,
+                  "cy": 0.78,
+                  "r": 0.28,
+                  "thickness": 0.032,
+                  "color": [
+                    175,
+                    210,
+                    205
+                  ],
+                  "alpha": 0.2,
+                  "speed": 0.4
+                },
+                {
+                  "type": "particles",
+                  "count": 34,
+                  "mode": "dust",
+                  "color": [
+                    210,
+                    220,
+                    215
+                  ],
+                  "alpha": 0.28,
+                  "speed": 0.38
+                }
+              ]
+            }
+          }
         }
       ],
       "circles": []
@@ -956,7 +1302,89 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c07/audio.m4a",
+            "duration": 119.61,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c07/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 18.44,
+                "src": "media/short_decks/c07/s01.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c07/s01_d.webp"
+              },
+              {
+                "t": 38.1,
+                "src": "media/short_decks/c07/s02.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c07/s02_d.webp"
+              },
+              {
+                "t": 61.46,
+                "src": "media/short_decks/c07/s03.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c07/s03_d.webp"
+              },
+              {
+                "t": 72.08,
+                "src": "media/short_decks/c07/s04.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c07/s04_d.webp"
+              },
+              {
+                "t": 94.24,
+                "src": "media/short_decks/c07/s05.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c07/s05_d.webp"
+              }
+            ],
+            "intro": {
+              "src": "media/short_decks/c07/cover.webp",
+              "duration": 5,
+              "zoom": [
+                1.0,
+                1.035
+              ],
+              "seed": 107,
+              "effects": [
+                {
+                  "type": "point_glow",
+                  "cx": 0.48,
+                  "cy": 0.48,
+                  "r": 0.21,
+                  "color": [
+                    255,
+                    205,
+                    120
+                  ],
+                  "alpha": 0.19,
+                  "speed": 0.5
+                },
+                {
+                  "type": "particles",
+                  "count": 46,
+                  "mode": "embers",
+                  "color": [
+                    165,
+                    225,
+                    175
+                  ],
+                  "alpha": 0.32,
+                  "speed": 0.48
+                },
+                {
+                  "type": "auto_bloom",
+                  "strength": 0.25,
+                  "speed": 0.4
+                }
+              ]
+            }
+          }
         },
         {
           "id": "q_c05_ch03_1",
@@ -967,7 +1395,95 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c05/audio.m4a",
+            "duration": 124.37,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c05/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 12.02,
+                "src": "media/short_decks/c05/s01.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c05/s01_d.webp"
+              },
+              {
+                "t": 41.7,
+                "src": "media/short_decks/c05/s02.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c05/s02_d.webp"
+              },
+              {
+                "t": 53.7,
+                "src": "media/short_decks/c05/s03.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c05/s03_d.webp"
+              },
+              {
+                "t": 77.52,
+                "src": "media/short_decks/c05/s04.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c05/s04_d.webp"
+              },
+              {
+                "t": 102.14,
+                "src": "media/short_decks/c05/s05.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c05/s05_d.webp"
+              }
+            ],
+            "intro": {
+              "src": "media/short_decks/c05/cover.webp",
+              "duration": 5,
+              "zoom": [
+                1.0,
+                1.035
+              ],
+              "seed": 105,
+              "effects": [
+                {
+                  "type": "scanner_beam",
+                  "orientation": "horizontal",
+                  "thickness": 0.015,
+                  "color": [
+                    175,
+                    220,
+                    210
+                  ],
+                  "alpha": 0.18,
+                  "speed": 0.55
+                },
+                {
+                  "type": "horizon_flare",
+                  "y": 0.58,
+                  "height": 0.22,
+                  "color": [
+                    195,
+                    215,
+                    210
+                  ],
+                  "alpha": 0.16,
+                  "speed": 0.35
+                },
+                {
+                  "type": "particles",
+                  "count": 36,
+                  "mode": "ash",
+                  "color": [
+                    190,
+                    210,
+                    205
+                  ],
+                  "alpha": 0.3,
+                  "speed": 0.45
+                }
+              ]
+            }
+          }
         },
         {
           "id": "q_c06_ch03_2",
@@ -978,7 +1494,97 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c06/audio.m4a",
+            "duration": 126.46,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c06/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 5.0,
+                "src": "media/short_decks/c06/s01.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c06/s01_d.webp"
+              },
+              {
+                "t": 31.06,
+                "src": "media/short_decks/c06/s02.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c06/s02_d.webp"
+              },
+              {
+                "t": 56.4,
+                "src": "media/short_decks/c06/s03.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c06/s03_d.webp"
+              },
+              {
+                "t": 70.14,
+                "src": "media/short_decks/c06/s04.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c06/s04_d.webp"
+              },
+              {
+                "t": 120.78,
+                "src": "media/short_decks/c06/s05.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c06/s05_d.webp"
+              }
+            ],
+            "intro": {
+              "src": "media/short_decks/c06/cover.webp",
+              "duration": 5,
+              "zoom": [
+                1.0,
+                1.035
+              ],
+              "seed": 106,
+              "effects": [
+                {
+                  "type": "region_pulse",
+                  "cx": 0.54,
+                  "cy": 0.55,
+                  "rx": 0.35,
+                  "ry": 0.22,
+                  "color": [
+                    255,
+                    198,
+                    112
+                  ],
+                  "alpha": 0.15,
+                  "speed": 0.45
+                },
+                {
+                  "type": "horizon_flare",
+                  "y": 0.62,
+                  "height": 0.24,
+                  "color": [
+                    160,
+                    195,
+                    190
+                  ],
+                  "alpha": 0.17,
+                  "speed": 0.35
+                },
+                {
+                  "type": "particles",
+                  "count": 40,
+                  "mode": "dust",
+                  "color": [
+                    185,
+                    210,
+                    205
+                  ],
+                  "alpha": 0.3,
+                  "speed": 0.42
+                }
+              ]
+            }
+          }
         }
       ],
       "circles": []
@@ -1262,7 +1868,94 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c08/audio.m4a",
+            "duration": 127.69,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c08/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 26.02,
+                "src": "media/short_decks/c08/s01.webp",
+                "parallax": false
+              },
+              {
+                "t": 42.76,
+                "src": "media/short_decks/c08/s02.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c08/s02_d.webp"
+              },
+              {
+                "t": 57.64,
+                "src": "media/short_decks/c08/s03.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c08/s03_d.webp"
+              },
+              {
+                "t": 86.42,
+                "src": "media/short_decks/c08/s04.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c08/s04_d.webp"
+              },
+              {
+                "t": 108.64,
+                "src": "media/short_decks/c08/s05.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c08/s05_d.webp"
+              }
+            ],
+            "intro": {
+              "src": "media/short_decks/c08/cover.webp",
+              "duration": 5,
+              "zoom": [
+                1.0,
+                1.035
+              ],
+              "seed": 108,
+              "effects": [
+                {
+                  "type": "point_glow",
+                  "cx": 0.44,
+                  "cy": 0.49,
+                  "r": 0.22,
+                  "color": [
+                    255,
+                    200,
+                    118
+                  ],
+                  "alpha": 0.19,
+                  "speed": 0.44
+                },
+                {
+                  "type": "horizontal_sweep",
+                  "width": 0.18,
+                  "color": [
+                    185,
+                    215,
+                    210
+                  ],
+                  "alpha": 0.16,
+                  "speed": 0.42
+                },
+                {
+                  "type": "particles",
+                  "count": 36,
+                  "mode": "dust",
+                  "color": [
+                    195,
+                    215,
+                    210
+                  ],
+                  "alpha": 0.29,
+                  "speed": 0.38
+                }
+              ]
+            }
+          }
         },
         {
           "id": "q_c09_ch04_1",
@@ -1273,7 +1966,84 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c09/audio.m4a",
+            "duration": 155.6,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c09/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 17.32,
+                "src": "media/short_decks/c09/s01.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c09/s01_d.webp"
+              },
+              {
+                "t": 42.5,
+                "src": "media/short_decks/c09/s02.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c09/s02_d.webp"
+              },
+              {
+                "t": 102.1,
+                "src": "media/short_decks/c09/s03.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c09/s03_d.webp"
+              },
+              {
+                "t": 121.02,
+                "src": "media/short_decks/c09/s04.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c09/s04_d.webp"
+              }
+            ],
+            "intro": {
+              "src": "media/short_decks/c09/cover.webp",
+              "duration": 5,
+              "zoom": [
+                1.0,
+                1.035
+              ],
+              "seed": 109,
+              "effects": [
+                {
+                  "type": "region_pulse",
+                  "cx": 0.32,
+                  "cy": 0.58,
+                  "rx": 0.34,
+                  "ry": 0.24,
+                  "color": [
+                    255,
+                    195,
+                    105
+                  ],
+                  "alpha": 0.15,
+                  "speed": 0.46
+                },
+                {
+                  "type": "particles",
+                  "count": 44,
+                  "mode": "ash",
+                  "color": [
+                    175,
+                    205,
+                    200
+                  ],
+                  "alpha": 0.33,
+                  "speed": 0.52
+                },
+                {
+                  "type": "auto_bloom",
+                  "strength": 0.24,
+                  "speed": 0.38
+                }
+              ]
+            }
+          }
         }
       ],
       "circles": []
@@ -1769,7 +2539,90 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c12/audio.m4a",
+            "duration": 141.57,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c12/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 22.16,
+                "src": "media/short_decks/c12/s01.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c12/s01_d.webp"
+              },
+              {
+                "t": 42.98,
+                "src": "media/short_decks/c12/s02.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c12/s02_d.webp"
+              },
+              {
+                "t": 70.92,
+                "src": "media/short_decks/c12/s03.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c12/s03_d.webp"
+              },
+              {
+                "t": 103.78,
+                "src": "media/short_decks/c12/s04.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c12/s04_d.webp"
+              },
+              {
+                "t": 126.64,
+                "src": "media/short_decks/c12/s05.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c12/s05_d.webp"
+              }
+            ],
+            "intro": {
+              "src": "media/short_decks/c12/cover.webp",
+              "duration": 5,
+              "zoom": [
+                1.0,
+                1.035
+              ],
+              "seed": 112,
+              "effects": [
+                {
+                  "type": "region_pulse",
+                  "cx": 0.65,
+                  "cy": 0.62,
+                  "rx": 0.34,
+                  "ry": 0.25,
+                  "color": [
+                    255,
+                    205,
+                    120
+                  ],
+                  "alpha": 0.15,
+                  "speed": 0.48
+                },
+                {
+                  "type": "particles",
+                  "count": 42,
+                  "mode": "dust",
+                  "color": [
+                    185,
+                    215,
+                    195
+                  ],
+                  "alpha": 0.3,
+                  "speed": 0.44
+                },
+                {
+                  "type": "auto_bloom",
+                  "strength": 0.26,
+                  "speed": 0.4
+                }
+              ]
+            }
+          }
         },
         {
           "id": "q_c10_ch06_1",
@@ -1780,7 +2633,95 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c10/audio.m4a",
+            "duration": 136.42,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c10/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 16.56,
+                "src": "media/short_decks/c10/s01.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c10/s01_d.webp"
+              },
+              {
+                "t": 46.68,
+                "src": "media/short_decks/c10/s02.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c10/s02_d.webp"
+              },
+              {
+                "t": 58.9,
+                "src": "media/short_decks/c10/s03.webp",
+                "parallax": false
+              },
+              {
+                "t": 88.82,
+                "src": "media/short_decks/c10/s04.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c10/s04_d.webp"
+              },
+              {
+                "t": 114.78,
+                "src": "media/short_decks/c10/s05.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c10/s05_d.webp"
+              }
+            ],
+            "intro": {
+              "src": "media/short_decks/c10/cover.webp",
+              "duration": 5,
+              "zoom": [
+                1.0,
+                1.035
+              ],
+              "seed": 110,
+              "effects": [
+                {
+                  "type": "point_glow",
+                  "cx": 0.52,
+                  "cy": 0.53,
+                  "r": 0.22,
+                  "color": [
+                    255,
+                    205,
+                    125
+                  ],
+                  "alpha": 0.19,
+                  "speed": 0.45
+                },
+                {
+                  "type": "horizon_flare",
+                  "y": 0.62,
+                  "height": 0.24,
+                  "color": [
+                    170,
+                    205,
+                    205
+                  ],
+                  "alpha": 0.17,
+                  "speed": 0.36
+                },
+                {
+                  "type": "particles",
+                  "count": 40,
+                  "mode": "ash",
+                  "color": [
+                    185,
+                    210,
+                    215
+                  ],
+                  "alpha": 0.31,
+                  "speed": 0.5
+                }
+              ]
+            }
+          }
         },
         {
           "id": "q_c13_ch06_2",
@@ -1791,7 +2732,96 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c13/audio.m4a",
+            "duration": 133.72,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c13/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 28.36,
+                "src": "media/short_decks/c13/s01.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c13/s01_d.webp"
+              },
+              {
+                "t": 55.78,
+                "src": "media/short_decks/c13/s02.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c13/s02_d.webp"
+              },
+              {
+                "t": 68.7,
+                "src": "media/short_decks/c13/s03.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c13/s03_d.webp"
+              },
+              {
+                "t": 96.86,
+                "src": "media/short_decks/c13/s04.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c13/s04_d.webp"
+              },
+              {
+                "t": 115.16,
+                "src": "media/short_decks/c13/s05.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c13/s05_d.webp"
+              }
+            ],
+            "intro": {
+              "src": "media/short_decks/c13/cover.webp",
+              "duration": 5,
+              "zoom": [
+                1.0,
+                1.035
+              ],
+              "seed": 113,
+              "effects": [
+                {
+                  "type": "scanner_beam",
+                  "orientation": "vertical",
+                  "thickness": 0.015,
+                  "color": [
+                    175,
+                    220,
+                    215
+                  ],
+                  "alpha": 0.18,
+                  "speed": 0.56
+                },
+                {
+                  "type": "point_glow",
+                  "cx": 0.48,
+                  "cy": 0.5,
+                  "r": 0.21,
+                  "color": [
+                    255,
+                    205,
+                    125
+                  ],
+                  "alpha": 0.18,
+                  "speed": 0.44
+                },
+                {
+                  "type": "particles",
+                  "count": 36,
+                  "mode": "dust",
+                  "color": [
+                    190,
+                    215,
+                    210
+                  ],
+                  "alpha": 0.29,
+                  "speed": 0.4
+                }
+              ]
+            }
+          }
         }
       ],
       "circles": []
@@ -2050,7 +3080,83 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c14/audio.m4a",
+            "duration": 123.97,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c14/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 9.98,
+                "src": "media/short_decks/c14/s01.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c14/s01_d.webp"
+              },
+              {
+                "t": 46.02,
+                "src": "media/short_decks/c14/s02.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c14/s02_d.webp"
+              },
+              {
+                "t": 87.46,
+                "src": "media/short_decks/c14/s03.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c14/s03_d.webp"
+              },
+              {
+                "t": 115.26,
+                "src": "media/short_decks/c14/s04.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c14/s04_d.webp"
+              }
+            ],
+            "intro": {
+              "src": "media/short_decks/c14/cover.webp",
+              "duration": 5,
+              "zoom": [
+                1.0,
+                1.035
+              ],
+              "seed": 114,
+              "effects": [
+                {
+                  "type": "point_glow",
+                  "cx": 0.46,
+                  "cy": 0.55,
+                  "r": 0.23,
+                  "color": [
+                    255,
+                    185,
+                    100
+                  ],
+                  "alpha": 0.2,
+                  "speed": 0.52
+                },
+                {
+                  "type": "particles",
+                  "count": 44,
+                  "mode": "embers",
+                  "color": [
+                    245,
+                    185,
+                    110
+                  ],
+                  "alpha": 0.32,
+                  "speed": 0.5
+                },
+                {
+                  "type": "auto_bloom",
+                  "strength": 0.24,
+                  "speed": 0.42
+                }
+              ]
+            }
+          }
         },
         {
           "id": "q_c11_ch07_1",
@@ -2061,7 +3167,94 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c11/audio.m4a",
+            "duration": 133.38,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c11/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 15.4,
+                "src": "media/short_decks/c11/s01.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c11/s01_d.webp"
+              },
+              {
+                "t": 47.82,
+                "src": "media/short_decks/c11/s02.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c11/s02_d.webp"
+              },
+              {
+                "t": 78.18,
+                "src": "media/short_decks/c11/s03.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c11/s03_d.webp"
+              },
+              {
+                "t": 89.74,
+                "src": "media/short_decks/c11/s04.webp",
+                "parallax": false
+              },
+              {
+                "t": 112.86,
+                "src": "media/short_decks/c11/s05.webp",
+                "parallax": false
+              }
+            ],
+            "intro": {
+              "src": "media/short_decks/c11/cover.webp",
+              "duration": 5,
+              "zoom": [
+                1.0,
+                1.035
+              ],
+              "seed": 111,
+              "effects": [
+                {
+                  "type": "radar_sweep",
+                  "cx": 0.52,
+                  "cy": 0.48,
+                  "r": 0.41,
+                  "color": [
+                    185,
+                    220,
+                    205
+                  ],
+                  "alpha": 0.14,
+                  "speed": 0.58
+                },
+                {
+                  "type": "horizon_flare",
+                  "y": 0.6,
+                  "height": 0.22,
+                  "color": [
+                    175,
+                    205,
+                    195
+                  ],
+                  "alpha": 0.16,
+                  "speed": 0.36
+                },
+                {
+                  "type": "particles",
+                  "count": 38,
+                  "mode": "dust",
+                  "color": [
+                    195,
+                    215,
+                    205
+                  ],
+                  "alpha": 0.29,
+                  "speed": 0.4
+                }
+              ]
+            }
+          }
         },
         {
           "id": "q_c17_ch07_2",
@@ -2072,7 +3265,95 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c17/audio.m4a",
+            "duration": 125.18,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c17/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 19.9,
+                "src": "media/short_decks/c17/s01.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c17/s01_d.webp"
+              },
+              {
+                "t": 35.72,
+                "src": "media/short_decks/c17/s02.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c17/s02_d.webp"
+              },
+              {
+                "t": 59.82,
+                "src": "media/short_decks/c17/s03.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c17/s03_d.webp"
+              },
+              {
+                "t": 92.7,
+                "src": "media/short_decks/c17/s04.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c17/s04_d.webp"
+              },
+              {
+                "t": 108.52,
+                "src": "media/short_decks/c17/s05.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c17/s05_d.webp"
+              },
+              {
+                "t": 118.02,
+                "src": "media/short_decks/c17/s06.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c17/s06_d.webp"
+              }
+            ],
+            "intro": {
+              "src": "media/short_decks/c17/cover.webp",
+              "duration": 5,
+              "zoom": [
+                1.0,
+                1.035
+              ],
+              "seed": 117,
+              "effects": [
+                {
+                  "type": "point_glow",
+                  "cx": 0.58,
+                  "cy": 0.54,
+                  "r": 0.23,
+                  "color": [
+                    255,
+                    198,
+                    110
+                  ],
+                  "alpha": 0.2,
+                  "speed": 0.46
+                },
+                {
+                  "type": "auto_bloom",
+                  "strength": 0.26,
+                  "speed": 0.4
+                },
+                {
+                  "type": "particles",
+                  "count": 38,
+                  "mode": "dust",
+                  "color": [
+                    190,
+                    210,
+                    205
+                  ],
+                  "alpha": 0.3,
+                  "speed": 0.42
+                }
+              ]
+            }
+          }
         }
       ],
       "circles": []
@@ -2301,7 +3582,96 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c15/audio.m4a",
+            "duration": 115.77,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c15/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 12.28,
+                "src": "media/short_decks/c15/s01.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c15/s01_d.webp"
+              },
+              {
+                "t": 36.66,
+                "src": "media/short_decks/c15/s02.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c15/s02_d.webp"
+              },
+              {
+                "t": 76.76,
+                "src": "media/short_decks/c15/s03.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c15/s03_d.webp"
+              },
+              {
+                "t": 92.54,
+                "src": "media/short_decks/c15/s04.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c15/s04_d.webp"
+              },
+              {
+                "t": 101.86,
+                "src": "media/short_decks/c15/s05.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c15/s05_d.webp"
+              }
+            ],
+            "intro": {
+              "src": "media/short_decks/c15/cover.webp",
+              "duration": 5,
+              "zoom": [
+                1.0,
+                1.035
+              ],
+              "seed": 115,
+              "effects": [
+                {
+                  "type": "horizon_flare",
+                  "y": 0.56,
+                  "height": 0.24,
+                  "color": [
+                    195,
+                    215,
+                    205
+                  ],
+                  "alpha": 0.17,
+                  "speed": 0.36
+                },
+                {
+                  "type": "point_glow",
+                  "cx": 0.44,
+                  "cy": 0.5,
+                  "r": 0.21,
+                  "color": [
+                    255,
+                    205,
+                    125
+                  ],
+                  "alpha": 0.18,
+                  "speed": 0.44
+                },
+                {
+                  "type": "particles",
+                  "count": 36,
+                  "mode": "dust",
+                  "color": [
+                    190,
+                    210,
+                    200
+                  ],
+                  "alpha": 0.28,
+                  "speed": 0.38
+                }
+              ]
+            }
+          }
         },
         {
           "id": "q_c16_ch08_1",
@@ -2312,7 +3682,94 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c16/audio.m4a",
+            "duration": 119.65,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c16/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 11.68,
+                "src": "media/short_decks/c16/s01.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c16/s01_d.webp"
+              },
+              {
+                "t": 21.7,
+                "src": "media/short_decks/c16/s02.webp",
+                "parallax": false
+              },
+              {
+                "t": 28.4,
+                "src": "media/short_decks/c16/s03.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c16/s03_d.webp"
+              },
+              {
+                "t": 79.66,
+                "src": "media/short_decks/c16/s04.webp",
+                "parallax": false
+              },
+              {
+                "t": 110.96,
+                "src": "media/short_decks/c16/s05.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c16/s05_d.webp"
+              }
+            ],
+            "intro": {
+              "src": "media/short_decks/c16/cover.webp",
+              "duration": 5,
+              "zoom": [
+                1.0,
+                1.035
+              ],
+              "seed": 116,
+              "effects": [
+                {
+                  "type": "region_pulse",
+                  "cx": 0.52,
+                  "cy": 0.52,
+                  "rx": 0.35,
+                  "ry": 0.23,
+                  "color": [
+                    255,
+                    190,
+                    100
+                  ],
+                  "alpha": 0.15,
+                  "speed": 0.48
+                },
+                {
+                  "type": "horizontal_sweep",
+                  "width": 0.18,
+                  "color": [
+                    175,
+                    210,
+                    215
+                  ],
+                  "alpha": 0.16,
+                  "speed": 0.45
+                },
+                {
+                  "type": "particles",
+                  "count": 40,
+                  "mode": "ash",
+                  "color": [
+                    180,
+                    205,
+                    210
+                  ],
+                  "alpha": 0.3,
+                  "speed": 0.46
+                }
+              ]
+            }
+          }
         },
         {
           "id": "q_c18_ch08_2",
@@ -2323,7 +3780,89 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c18/audio.m4a",
+            "duration": 111.08,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c18/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 27.38,
+                "src": "media/short_decks/c18/s01.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c18/s01_d.webp"
+              },
+              {
+                "t": 54.76,
+                "src": "media/short_decks/c18/s02.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c18/s02_d.webp"
+              },
+              {
+                "t": 70.52,
+                "src": "media/short_decks/c18/s03.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c18/s03_d.webp"
+              },
+              {
+                "t": 84.98,
+                "src": "media/short_decks/c18/s04.webp",
+                "parallax": false
+              },
+              {
+                "t": 104.7,
+                "src": "media/short_decks/c18/s05.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c18/s05_d.webp"
+              }
+            ],
+            "intro": {
+              "src": "media/short_decks/c18/cover.webp",
+              "duration": 5,
+              "zoom": [
+                1.0,
+                1.035
+              ],
+              "seed": 118,
+              "effects": [
+                {
+                  "type": "ring_glow",
+                  "cx": 0.5,
+                  "cy": 0.52,
+                  "r": 0.3,
+                  "thickness": 0.032,
+                  "color": [
+                    225,
+                    220,
+                    180
+                  ],
+                  "alpha": 0.21,
+                  "speed": 0.42
+                },
+                {
+                  "type": "auto_bloom",
+                  "strength": 0.24,
+                  "speed": 0.38
+                },
+                {
+                  "type": "particles",
+                  "count": 36,
+                  "mode": "dust",
+                  "color": [
+                    205,
+                    215,
+                    205
+                  ],
+                  "alpha": 0.28,
+                  "speed": 0.38
+                }
+              ]
+            }
+          }
         }
       ],
       "circles": []
@@ -2567,7 +4106,95 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c19/audio.m4a",
+            "duration": 111.57,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c19/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 12.52,
+                "src": "media/short_decks/c19/s01.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c19/s01_d.webp"
+              },
+              {
+                "t": 47.6,
+                "src": "media/short_decks/c19/s02.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c19/s02_d.webp"
+              },
+              {
+                "t": 60.34,
+                "src": "media/short_decks/c19/s03.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c19/s03_d.webp"
+              },
+              {
+                "t": 71.84,
+                "src": "media/short_decks/c19/s04.webp",
+                "parallax": false
+              },
+              {
+                "t": 82.94,
+                "src": "media/short_decks/c19/s05.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c19/s05_d.webp"
+              }
+            ],
+            "intro": {
+              "src": "media/short_decks/c19/cover.webp",
+              "duration": 5,
+              "zoom": [
+                1.0,
+                1.035
+              ],
+              "seed": 119,
+              "effects": [
+                {
+                  "type": "point_glow",
+                  "cx": 0.48,
+                  "cy": 0.52,
+                  "r": 0.22,
+                  "color": [
+                    255,
+                    205,
+                    120
+                  ],
+                  "alpha": 0.19,
+                  "speed": 0.46
+                },
+                {
+                  "type": "horizon_flare",
+                  "y": 0.62,
+                  "height": 0.22,
+                  "color": [
+                    175,
+                    205,
+                    205
+                  ],
+                  "alpha": 0.16,
+                  "speed": 0.38
+                },
+                {
+                  "type": "particles",
+                  "count": 40,
+                  "mode": "ash",
+                  "color": [
+                    185,
+                    210,
+                    210
+                  ],
+                  "alpha": 0.31,
+                  "speed": 0.48
+                }
+              ]
+            }
+          }
         },
         {
           "id": "q_c20_ch09_1",
@@ -2578,7 +4205,103 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c20/audio.m4a",
+            "duration": 133.28,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c20/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 13.66,
+                "src": "media/short_decks/c20/s01.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c20/s01_d.webp"
+              },
+              {
+                "t": 26.02,
+                "src": "media/short_decks/c20/s02.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c20/s02_d.webp"
+              },
+              {
+                "t": 66.76,
+                "src": "media/short_decks/c20/s03.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c20/s03_d.webp"
+              },
+              {
+                "t": 91.28,
+                "src": "media/short_decks/c20/s04.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c20/s04_d.webp"
+              },
+              {
+                "t": 114.06,
+                "src": "media/short_decks/c20/s05.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c20/s05_d.webp"
+              },
+              {
+                "t": 123.32,
+                "src": "media/short_decks/c20/s06.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c20/s06_d.webp"
+              }
+            ],
+            "intro": {
+              "src": "media/short_decks/c20/cover.webp",
+              "duration": 5,
+              "zoom": [
+                1.0,
+                1.035
+              ],
+              "seed": 120,
+              "effects": [
+                {
+                  "type": "region_pulse",
+                  "cx": 0.6,
+                  "cy": 0.54,
+                  "rx": 0.34,
+                  "ry": 0.22,
+                  "color": [
+                    255,
+                    198,
+                    112
+                  ],
+                  "alpha": 0.15,
+                  "speed": 0.46
+                },
+                {
+                  "type": "horizon_flare",
+                  "y": 0.6,
+                  "height": 0.24,
+                  "color": [
+                    180,
+                    205,
+                    210
+                  ],
+                  "alpha": 0.17,
+                  "speed": 0.36
+                },
+                {
+                  "type": "particles",
+                  "count": 38,
+                  "mode": "ash",
+                  "color": [
+                    190,
+                    210,
+                    215
+                  ],
+                  "alpha": 0.3,
+                  "speed": 0.45
+                }
+              ]
+            }
+          }
         }
       ],
       "circles": []
@@ -2792,7 +4515,96 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c21/audio.m4a",
+            "duration": 125.53,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c21/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 26.26,
+                "src": "media/short_decks/c21/s01.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c21/s01_d.webp"
+              },
+              {
+                "t": 54.98,
+                "src": "media/short_decks/c21/s02.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c21/s02_d.webp"
+              },
+              {
+                "t": 78.48,
+                "src": "media/short_decks/c21/s03.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c21/s03_d.webp"
+              },
+              {
+                "t": 86.7,
+                "src": "media/short_decks/c21/s04.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c21/s04_d.webp"
+              },
+              {
+                "t": 106.72,
+                "src": "media/short_decks/c21/s05.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c21/s05_d.webp"
+              }
+            ],
+            "intro": {
+              "src": "media/short_decks/c21/cover.webp",
+              "duration": 5,
+              "zoom": [
+                1.0,
+                1.035
+              ],
+              "seed": 121,
+              "effects": [
+                {
+                  "type": "point_glow",
+                  "cx": 0.48,
+                  "cy": 0.62,
+                  "r": 0.21,
+                  "color": [
+                    255,
+                    205,
+                    125
+                  ],
+                  "alpha": 0.19,
+                  "speed": 0.44
+                },
+                {
+                  "type": "horizon_flare",
+                  "y": 0.68,
+                  "height": 0.22,
+                  "color": [
+                    185,
+                    210,
+                    205
+                  ],
+                  "alpha": 0.16,
+                  "speed": 0.35
+                },
+                {
+                  "type": "particles",
+                  "count": 34,
+                  "mode": "dust",
+                  "color": [
+                    200,
+                    215,
+                    210
+                  ],
+                  "alpha": 0.28,
+                  "speed": 0.38
+                }
+              ]
+            }
+          }
         },
         {
           "id": "q_c22_ch10_1",
@@ -2803,7 +4615,96 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c22/audio.m4a",
+            "duration": 128.06,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c22/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 31.46,
+                "src": "media/short_decks/c22/s01.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c22/s01_d.webp"
+              },
+              {
+                "t": 49.64,
+                "src": "media/short_decks/c22/s02.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c22/s02_d.webp"
+              },
+              {
+                "t": 67.9,
+                "src": "media/short_decks/c22/s03.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c22/s03_d.webp"
+              },
+              {
+                "t": 83.28,
+                "src": "media/short_decks/c22/s04.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c22/s04_d.webp"
+              },
+              {
+                "t": 101.18,
+                "src": "media/short_decks/c22/s05.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c22/s05_d.webp"
+              }
+            ],
+            "intro": {
+              "src": "media/short_decks/c22/cover.webp",
+              "duration": 5,
+              "zoom": [
+                1.0,
+                1.035
+              ],
+              "seed": 122,
+              "effects": [
+                {
+                  "type": "region_pulse",
+                  "cx": 0.54,
+                  "cy": 0.54,
+                  "rx": 0.35,
+                  "ry": 0.22,
+                  "color": [
+                    255,
+                    195,
+                    110
+                  ],
+                  "alpha": 0.15,
+                  "speed": 0.46
+                },
+                {
+                  "type": "horizontal_sweep",
+                  "width": 0.18,
+                  "color": [
+                    185,
+                    215,
+                    210
+                  ],
+                  "alpha": 0.16,
+                  "speed": 0.42
+                },
+                {
+                  "type": "particles",
+                  "count": 38,
+                  "mode": "dust",
+                  "color": [
+                    195,
+                    215,
+                    210
+                  ],
+                  "alpha": 0.29,
+                  "speed": 0.4
+                }
+              ]
+            }
+          }
         },
         {
           "id": "q_c23_ch10_2",
@@ -2814,7 +4715,83 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c23/audio.m4a",
+            "duration": 114.61,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c23/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 17.92,
+                "src": "media/short_decks/c23/s01.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c23/s01_d.webp"
+              },
+              {
+                "t": 35.88,
+                "src": "media/short_decks/c23/s02.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c23/s02_d.webp"
+              },
+              {
+                "t": 63.82,
+                "src": "media/short_decks/c23/s03.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c23/s03_d.webp"
+              },
+              {
+                "t": 89.18,
+                "src": "media/short_decks/c23/s04.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c23/s04_d.webp"
+              }
+            ],
+            "intro": {
+              "src": "media/short_decks/c23/cover.webp",
+              "duration": 5,
+              "zoom": [
+                1.0,
+                1.035
+              ],
+              "seed": 123,
+              "effects": [
+                {
+                  "type": "point_glow",
+                  "cx": 0.52,
+                  "cy": 0.56,
+                  "r": 0.22,
+                  "color": [
+                    255,
+                    205,
+                    125
+                  ],
+                  "alpha": 0.19,
+                  "speed": 0.44
+                },
+                {
+                  "type": "auto_bloom",
+                  "strength": 0.24,
+                  "speed": 0.38
+                },
+                {
+                  "type": "particles",
+                  "count": 40,
+                  "mode": "ash",
+                  "color": [
+                    190,
+                    210,
+                    210
+                  ],
+                  "alpha": 0.3,
+                  "speed": 0.48
+                }
+              ]
+            }
+          }
         },
         {
           "id": "q_c24_ch10_3",
@@ -2825,7 +4802,89 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c24/audio.m4a",
+            "duration": 101.4,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c24/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 12.46,
+                "src": "media/short_decks/c24/s01.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c24/s01_d.webp"
+              },
+              {
+                "t": 33.16,
+                "src": "media/short_decks/c24/s02.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c24/s02_d.webp"
+              },
+              {
+                "t": 49.54,
+                "src": "media/short_decks/c24/s03.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c24/s03_d.webp"
+              },
+              {
+                "t": 73.0,
+                "src": "media/short_decks/c24/s04.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c24/s04_d.webp"
+              },
+              {
+                "t": 94.22,
+                "src": "media/short_decks/c24/s05.webp",
+                "parallax": false
+              }
+            ],
+            "intro": {
+              "src": "media/short_decks/c24/cover.webp",
+              "duration": 5,
+              "zoom": [
+                1.0,
+                1.035
+              ],
+              "seed": 124,
+              "effects": [
+                {
+                  "type": "region_pulse",
+                  "cx": 0.55,
+                  "cy": 0.5,
+                  "rx": 0.34,
+                  "ry": 0.22,
+                  "color": [
+                    255,
+                    190,
+                    100
+                  ],
+                  "alpha": 0.15,
+                  "speed": 0.48
+                },
+                {
+                  "type": "particles",
+                  "count": 42,
+                  "mode": "dust",
+                  "color": [
+                    180,
+                    210,
+                    200
+                  ],
+                  "alpha": 0.31,
+                  "speed": 0.45
+                },
+                {
+                  "type": "auto_bloom",
+                  "strength": 0.25,
+                  "speed": 0.4
+                }
+              ]
+            }
+          }
         }
       ],
       "circles": []
@@ -3039,7 +5098,102 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c25/audio.m4a",
+            "duration": 131.61,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c25/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 5.7,
+                "src": "media/short_decks/c25/s01.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c25/s01_d.webp"
+              },
+              {
+                "t": 11.18,
+                "src": "media/short_decks/c25/s02.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c25/s02_d.webp"
+              },
+              {
+                "t": 51.02,
+                "src": "media/short_decks/c25/s03.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c25/s03_d.webp"
+              },
+              {
+                "t": 66.38,
+                "src": "media/short_decks/c25/s04.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c25/s04_d.webp"
+              },
+              {
+                "t": 82.7,
+                "src": "media/short_decks/c25/s05.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c25/s05_d.webp"
+              },
+              {
+                "t": 112.42,
+                "src": "media/short_decks/c25/s06.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c25/s06_d.webp"
+              }
+            ],
+            "intro": {
+              "src": "media/short_decks/c25/cover.webp",
+              "duration": 5,
+              "zoom": [
+                1.0,
+                1.035
+              ],
+              "seed": 125,
+              "effects": [
+                {
+                  "type": "point_glow",
+                  "cx": 0.68,
+                  "cy": 0.48,
+                  "r": 0.23,
+                  "color": [
+                    255,
+                    200,
+                    115
+                  ],
+                  "alpha": 0.2,
+                  "speed": 0.46
+                },
+                {
+                  "type": "horizon_flare",
+                  "y": 0.64,
+                  "height": 0.24,
+                  "color": [
+                    165,
+                    205,
+                    195
+                  ],
+                  "alpha": 0.17,
+                  "speed": 0.36
+                },
+                {
+                  "type": "particles",
+                  "count": 42,
+                  "mode": "ash",
+                  "color": [
+                    185,
+                    215,
+                    205
+                  ],
+                  "alpha": 0.31,
+                  "speed": 0.48
+                }
+              ]
+            }
+          }
         },
         {
           "id": "q_c26_ch11_1",
@@ -3050,7 +5204,90 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c26/audio.m4a",
+            "duration": 125.81,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c26/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 25.24,
+                "src": "media/short_decks/c26/s01.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c26/s01_d.webp"
+              },
+              {
+                "t": 76.08,
+                "src": "media/short_decks/c26/s02.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c26/s02_d.webp"
+              },
+              {
+                "t": 95.64,
+                "src": "media/short_decks/c26/s03.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c26/s03_d.webp"
+              },
+              {
+                "t": 118.2,
+                "src": "media/short_decks/c26/s04.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c26/s04_d.webp"
+              }
+            ],
+            "intro": {
+              "src": "media/short_decks/c26/cover.webp",
+              "duration": 5,
+              "zoom": [
+                1.0,
+                1.035
+              ],
+              "seed": 126,
+              "effects": [
+                {
+                  "type": "point_glow",
+                  "cx": 0.78,
+                  "cy": 0.26,
+                  "r": 0.21,
+                  "color": [
+                    255,
+                    200,
+                    115
+                  ],
+                  "alpha": 0.19,
+                  "speed": 0.45
+                },
+                {
+                  "type": "scanner_beam",
+                  "orientation": "horizontal",
+                  "thickness": 0.015,
+                  "color": [
+                    185,
+                    215,
+                    210
+                  ],
+                  "alpha": 0.18,
+                  "speed": 0.52
+                },
+                {
+                  "type": "particles",
+                  "count": 40,
+                  "mode": "ash",
+                  "color": [
+                    185,
+                    210,
+                    210
+                  ],
+                  "alpha": 0.3,
+                  "speed": 0.5
+                }
+              ]
+            }
+          }
         },
         {
           "id": "q_c27_ch11_2",
@@ -3061,7 +5298,96 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c27/audio.m4a",
+            "duration": 132.93,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c27/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 14.7,
+                "src": "media/short_decks/c27/s01.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c27/s01_d.webp"
+              },
+              {
+                "t": 68.88,
+                "src": "media/short_decks/c27/s02.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c27/s02_d.webp"
+              },
+              {
+                "t": 79.46,
+                "src": "media/short_decks/c27/s03.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c27/s03_d.webp"
+              },
+              {
+                "t": 91.72,
+                "src": "media/short_decks/c27/s04.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c27/s04_d.webp"
+              },
+              {
+                "t": 112.18,
+                "src": "media/short_decks/c27/s05.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c27/s05_d.webp"
+              }
+            ],
+            "intro": {
+              "src": "media/short_decks/c27/cover.webp",
+              "duration": 5,
+              "zoom": [
+                1.0,
+                1.035
+              ],
+              "seed": 127,
+              "effects": [
+                {
+                  "type": "point_glow",
+                  "cx": 0.6,
+                  "cy": 0.47,
+                  "r": 0.22,
+                  "color": [
+                    255,
+                    198,
+                    108
+                  ],
+                  "alpha": 0.2,
+                  "speed": 0.48
+                },
+                {
+                  "type": "horizon_flare",
+                  "y": 0.56,
+                  "height": 0.22,
+                  "color": [
+                    180,
+                    205,
+                    205
+                  ],
+                  "alpha": 0.16,
+                  "speed": 0.36
+                },
+                {
+                  "type": "particles",
+                  "count": 42,
+                  "mode": "ash",
+                  "color": [
+                    185,
+                    210,
+                    210
+                  ],
+                  "alpha": 0.31,
+                  "speed": 0.5
+                }
+              ]
+            }
+          }
         },
         {
           "id": "q_c28_ch11_3",
@@ -3072,7 +5398,98 @@
           "shortSrc": null,
           "youtubeId": null,
           "youtubeUrl": null,
-          "durationSec": 12
+          "durationSec": 12,
+          "shortDeck": {
+            "audio": "media/short_decks/c28/audio.m4a",
+            "duration": 125.64,
+            "slides": [
+              {
+                "t": 0.0,
+                "src": "media/short_decks/c28/info.webp",
+                "parallax": false
+              },
+              {
+                "t": 12.46,
+                "src": "media/short_decks/c28/s01.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c28/s01_d.webp"
+              },
+              {
+                "t": 32.86,
+                "src": "media/short_decks/c28/s02.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c28/s02_d.webp"
+              },
+              {
+                "t": 76.32,
+                "src": "media/short_decks/c28/s03.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c28/s03_d.webp"
+              },
+              {
+                "t": 90.22,
+                "src": "media/short_decks/c28/s04.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c28/s04_d.webp"
+              },
+              {
+                "t": 109.4,
+                "src": "media/short_decks/c28/s05.webp",
+                "parallax": true,
+                "depth": "media/short_decks/c28/s05_d.webp"
+              }
+            ],
+            "intro": {
+              "src": "media/short_decks/c28/cover.webp",
+              "duration": 5,
+              "zoom": [
+                1.0,
+                1.035
+              ],
+              "seed": 128,
+              "effects": [
+                {
+                  "type": "region_pulse",
+                  "cx": 0.44,
+                  "cy": 0.44,
+                  "rx": 0.34,
+                  "ry": 0.22,
+                  "color": [
+                    255,
+                    195,
+                    105
+                  ],
+                  "alpha": 0.15,
+                  "speed": 0.46
+                },
+                {
+                  "type": "radar_sweep",
+                  "cx": 0.28,
+                  "cy": 0.36,
+                  "r": 0.4,
+                  "color": [
+                    180,
+                    215,
+                    205
+                  ],
+                  "alpha": 0.13,
+                  "speed": 0.54
+                },
+                {
+                  "type": "particles",
+                  "count": 44,
+                  "mode": "ash",
+                  "color": [
+                    185,
+                    210,
+                    205
+                  ],
+                  "alpha": 0.32,
+                  "speed": 0.52
+                }
+              ]
+            }
+          }
         }
       ],
       "circles": []
